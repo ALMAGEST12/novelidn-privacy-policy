@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovelID — Privacy Policy</title>
+    <style>
+        /* ─── RESET & BASE ─── */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+                         Oxygen, Ubuntu, Cantarell, sans-serif;
+            background-color: #0A0A0A;
+            color: #E0E0E0;
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+
+        /* ─── HEADER ─── */
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 60px 20px 50px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(
+                ellipse at center,
+                rgba(99, 102, 241, 0.08) 0%,
+                transparent 70%
+            );
+            pointer-events: none;
+        }
+
+        .header h1 {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: #FFFFFF;
+            margin-bottom: 8px;
+            position: relative;
+        }
+
+        .header .app-name {
+            color: #818CF8;
+        }
+
+        .header p {
+            font-size: clamp(0.9rem, 2vw, 1.05rem);
+            color: #94A3B8;
+            position: relative;
+        }
+
+        /* ─── NAVIGATION ─── */
+        .nav-bar {
+            background: #111111;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            padding: 12px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav-bar a {
+            color: #94A3B8;
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            padding: 6px 14px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .nav-bar a:hover {
+            color: #FFFFFF;
+            background: rgba(255, 255, 255, 0.06);
+        }
+
+        /* ─── CONTAINER ─── */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        /* ─── BADGE ─── */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(59, 130, 246, 0.08);
+            border: 1px solid rgba(59, 130, 246, 0.15);
+            padding: 10px 18px;
+            border-radius: 12px;
+            margin-bottom: 36px;
+            font-size: 0.88rem;
+            color: #93C5FD;
+            font-weight: 500;
+        }
+
+        .badge svg {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+        }
+
+        /* ─── INTRO CARD ─── */
+        .intro-card {
+            background: #1C1C1E;
+            border: 1px solid rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 40px;
+            font-size: 1rem;
+            color: #CBD5E1;
+            line-height: 1.8;
+        }
+
+        /* ─── SECTIONS ─── */
+        .section {
+            margin-bottom: 40px;
+            scroll-margin-top: 80px;
+        }
+
+        .section h2 {
+            font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+
+        .section p {
+            color: #94A3B8;
+            font-size: 0.95rem;
+            line-height: 1.8;
+            white-space: pre-line;
+        }
+
+        .section ul {
+            list-style: none;
+            margin: 12px 0;
+            padding: 0;
+        }
+
+        .section ul li {
+            color: #94A3B8;
+            font-size: 0.95rem;
+            padding: 6px 0 6px 24px;
+            position: relative;
+            line-height: 1.6;
+        }
+
+        .section ul li::before {
+            content: '•';
+            color: #818CF8;
+            font-weight: bold;
+            position: absolute;
+            left: 8px;
+        }
+
+        /* ─── HIGHLIGHT BOX ─── */
+        .highlight-box {
+            background: rgba(129, 140, 248, 0.06);
+            border: 1px solid rgba(129, 140, 248, 0.1);
+            border-radius: 12px;
+            padding: 20px 24px;
+            margin: 16px 0;
+        }
+
+        .highlight-box p {
+            color: #C7D2FE !important;
+            font-size: 0.93rem;
+        }
+
+        /* ─── CONTACT CARD ─── */
+        .contact-card {
+            background: linear-gradient(135deg, #1a1a2e, #1C1C1E);
+            border: 1px solid rgba(129, 140, 248, 0.12);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            margin-top: 48px;
+        }
+
+        .contact-card h2 {
+            color: #FFFFFF;
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            border: none;
+            padding: 0;
+        }
+
+        .contact-card p {
+            color: #94A3B8;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .contact-card a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #818CF8;
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 12px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s ease;
+        }
+
+        .contact-card a:hover {
+            background: #6366F1;
+            transform: translateY(-1px);
+        }
+
+        /* ─── FOOTER ─── */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+            margin-top: 40px;
+        }
+
+        .footer p {
+            color: #475569;
+            font-size: 0.85rem;
+        }
+
+        .footer .app-link {
+            color: #818CF8;
+            text-decoration: none;
+        }
+
+        /* ─── RESPONSIVE ─── */
+        @media (max-width: 600px) {
+            .container {
+                padding: 28px 18px 60px;
+            }
+
+            .header {
+                padding: 40px 18px 36px;
+            }
+
+            .intro-card {
+                padding: 20px;
+            }
+
+            .contact-card {
+                padding: 24px;
+            }
+
+            .nav-bar {
+                gap: 8px;
+            }
+
+            .nav-bar a {
+                font-size: 0.78rem;
+                padding: 5px 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ─── HEADER ─── -->
+    <div class="header">
+        <h1>🔒 <span class="app-name">NovelID</span> Privacy Policy</h1>
+        <p>Your privacy matters to us</p>
+    </div>
+
+    <!-- ─── NAVIGATION ─── -->
+    <nav class="nav-bar">
+        <a href="#info-collect">Information</a>
+        <a href="#how-use">Usage</a>
+        <a href="#data-storage">Storage</a>
+        <a href="#third-party">Third-Party</a>
+        <a href="#your-rights">Your Rights</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- ─── CONTENT ─── -->
+    <div class="container">
+
+        <!-- Badge -->
+        <div class="badge">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                 stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            Last updated: January 1, 2025
+        </div>
+
+        <!-- Intro -->
+        <div class="intro-card">
+            Your privacy is important to us. This Privacy Policy explains how
+            <strong>NovelID</strong> collects, uses, and protects your information
+            when you use our application. By using NovelID, you agree to the
+            practices described in this policy.
+        </div>
+
+        <!-- Section 1 -->
+        <div class="section" id="info-collect">
+            <h2>1. Information We Collect</h2>
+            <p>NovelID is designed with your privacy in mind. We collect minimal
+               data to provide you with the best reading experience.</p>
+
+            <div class="highlight-box">
+                <p><strong>📱 Data stored locally on your device:</strong></p>
+            </div>
+            <ul>
+                <li>Username and profile preferences</li>
+                <li>Reading history and progress</li>
+                <li>Favorite novels list</li>
+                <li>App settings and preferences</li>
+            </ul>
+
+            <div class="highlight-box">
+                <p><strong>🌐 Data that may be collected automatically:</strong></p>
+            </div>
+            <ul>
+                <li>Device type and operating system version</li>
+                <li>App crash reports and performance data</li>
+                <li>General usage statistics (anonymized)</li>
+            </ul>
+        </div>
+
+        <!-- Section 2 -->
+        <div class="section" id="how-use">
+            <h2>2. How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Provide and maintain the app functionality</li>
+                <li>Save your reading progress and preferences</li>
+                <li>Improve app performance and user experience</li>
+                <li>Fix bugs and technical issues</li>
+                <li>Analyze usage patterns (anonymized data only)</li>
+            </ul>
+        </div>
+
+        <!-- Section 3 -->
+        <div class="section" id="data-storage">
+            <h2>3. Data Storage &amp; Security</h2>
+            <p>Your personal data is stored exclusively on your device using
+               secure local storage mechanisms (SharedPreferences and Hive
+               database). We do <strong>NOT</strong>:</p>
+            <ul>
+                <li>Upload your personal data to external servers</li>
+                <li>Share your reading history with third parties</li>
+                <li>Track your location</li>
+                <li>Access your contacts, photos, or files</li>
+            </ul>
+            <p>The only network requests made are to fetch novel content from
+               publicly available third-party sources.</p>
+        </div>
+
+        <!-- Section 4 -->
+        <div class="section" id="third-party">
+            <h2>4. Third-Party Services</h2>
+            <p>The app may use the following third-party services:</p>
+            <ul>
+                <li><strong>Google Play Services</strong> — for app distribution
+                    and updates</li>
+                <li><strong>Google Play Billing</strong> — for processing in-app
+                    purchases</li>
+                <li><strong>Firebase Crashlytics</strong> — for crash reporting
+                    (anonymized)</li>
+                <li><strong>Third-party websites</strong> — for fetching novel
+                    content</li>
+            </ul>
+            <p>Each third-party service has its own privacy policy. We encourage
+               you to review their respective policies.</p>
+        </div>
+
+        <!-- Section 5 -->
+        <div class="section">
+            <h2>5. Third-Party Content</h2>
+            <p>NovelID acts solely as an aggregator and reader interface. All novel
+               content displayed within the app is sourced from publicly available
+               third-party websites. NovelID does <strong>NOT</strong> own, create,
+               host, or store any novel content.</p>
+            <p>All rights to the novels and their content belong entirely to their
+               respective original authors, publishers, and/or licensors. If you
+               are a rights holder and believe any content infringes your
+               intellectual property, please contact us at
+               <strong>novelindonesia0@gmail.com</strong> for prompt removal.</p>
+        </div>
+
+        <!-- Section 6 -->
+        <div class="section">
+            <h2>6. Advertising</h2>
+            <p>The free version of NovelID may display advertisements provided by
+               third-party ad networks. These networks may collect anonymized data
+               to serve relevant ads. Upgrading to PRO removes all advertisements.</p>
+            <p>You can opt out of personalized advertising through your device
+               settings.</p>
+        </div>
+
+        <!-- Section 7 -->
+        <div class="section">
+            <h2>7. Children's Privacy</h2>
+            <p>NovelID is not directed at children under the age of 13. We do not
+               knowingly collect personal information from children. If you are a
+               parent or guardian and believe your child has provided personal
+               information, please contact us so we can take appropriate action.</p>
+        </div>
+
+        <!-- Section 8 -->
+        <div class="section" id="your-rights">
+            <h2>8. Your Rights</h2>
+            <p>You have the following rights regarding your data:</p>
+            <ul>
+                <li><strong>Access</strong> — View all data stored within the
+                    app</li>
+                <li><strong>Deletion</strong> — Clear all data via Settings →
+                    Clear All Data</li>
+                <li><strong>Portability</strong> — Your data is stored locally and
+                    can be backed up with your device</li>
+                <li><strong>Opt-out</strong> — Disable notifications and
+                    personalized ads</li>
+            </ul>
+            <p>Since all data is stored locally, you have full control over your
+               information at all times.</p>
+        </div>
+
+        <!-- Section 9 -->
+        <div class="section">
+            <h2>9. Data Retention</h2>
+            <p>Your data is retained on your device for as long as the app is
+               installed. When you uninstall the app or use the "Clear All Data"
+               feature, all local data is permanently deleted and cannot be
+               recovered.</p>
+        </div>
+
+        <!-- Section 10 -->
+        <div class="section">
+            <h2>10. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy from time to time. Changes will
+               be reflected within the app and on this page with an updated
+               "Last updated" date. We encourage you to review this policy
+               periodically.</p>
+        </div>
+
+        <!-- Section 11 — Contact -->
+        <div class="section" id="contact">
+            <div class="contact-card">
+                <h2>11. Contact Us</h2>
+                <p>If you have any questions, concerns, or requests regarding
+                   this Privacy Policy, please reach out to us. We aim to
+                   respond to all inquiries within 48 hours.</p>
+                <a href="mailto:novelindonesia0@gmail.com">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                         fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                         stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                              d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2
+                                 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2
+                                 2 0 002 2z"/>
+                    </svg>
+                    novelindonesia0@gmail.com
+                </a>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p>© 2025 <span class="app-link">NovelID</span>. All rights reserved.</p>
+        </div>
+    </div>
+
+</body>
+</html>
